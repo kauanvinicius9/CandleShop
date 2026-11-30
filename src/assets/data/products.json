@@ -8,7 +8,7 @@
     "fragrance": "Floral, Fresca, Adocicada, Herbal",
     "description": "",
     "price": 31.9,
-    "imagePlaceholder": "assets/candles/candleLavander.webp",
+    "imagePlaceholder": "assets/images/candles/candleLavander.webp",
     "weightG": 90
   },
   {
@@ -20,7 +20,7 @@
     "fragrance": "Cremosidade, Baunilha, Gourmand Oriental",
     "description": "",
     "price": 31.9,
-    "imagePlaceholder": "assets/candles/candlePistachio.webp",
+    "imagePlaceholder": "assets/images/candles/candlePistachio.webp",
     "weightG": 90
   },
   {
@@ -32,7 +32,7 @@
     "fragrance": "Fresco, Elegante, Jasmin, Flor de Lótus",
     "description": "",
     "price": 31.9,
-    "imagePlaceholder": "assets/candles/candleWhiteTea.webp",
+    "imagePlaceholder": "assets/images/candles/candleWhiteTea.webp",
     "weightG": 90
   },
   {
@@ -44,7 +44,7 @@
     "fragrance": "Morango, Doce, Fruta",
     "description": "",
     "price": 46.9,
-    "imagePlaceholder": "assets/candles/candleStrawberry1.webp",
+    "imagePlaceholder": "assets/images/candles/candleStrawberry1.webp",
     "weightG": 100
   },
   {
@@ -56,7 +56,7 @@
     "fragrance": "Morango, Doce, Fruta",
     "description": "",
     "price": 36.9,
-    "imagePlaceholder": "assets/candles/candleStrawBerry2.webp",
+    "imagePlaceholder": "assets/images/candles/candleStrawBerry2.webp",
     "weightG": 100
   },
   {
@@ -68,7 +68,7 @@
     "fragrance": "Morango, Doce, Fruta",
     "description": "",
     "price": 69.9,
-    "imagePlaceholder": "assets/candles/candleStrawBerry3.webp",
+    "imagePlaceholder": "assets/images/candles/candleStrawBerry3.webp",
     "weightG": 300
   },
   {
@@ -80,7 +80,7 @@
     "fragrance": "Cereja",
     "description": "",
     "price": 35.9,
-    "imagePlaceholder": "assets/candles/candleCherryBlossom.webp",
+    "imagePlaceholder": "assets/images/candles/candleCherryBlossom.webp",
     "weightG": 80
   },
   {
@@ -92,7 +92,7 @@
     "fragrance": "Floral, Fresca, Adocicada, Herbal",
     "description": "",
     "price": 35.9,
-    "imagePlaceholder": "assets/candles/candleLavander2.webp",
+    "imagePlaceholder": "assets/images/candles/candleLavander2.webp",
     "weightG": 80
   },
   {
@@ -104,7 +104,7 @@
     "fragrance": "Proteção, Energia, Peônia, Pavio de Madeira",
     "description": "",
     "price": 46.9,
-    "imagePlaceholder": "assets/candles/candleEvilEye.webp",
+    "imagePlaceholder": "assets/images/candles/candleEvilEye.webp",
     "weightG": 80
   },
   {
@@ -116,7 +116,7 @@
     "fragrance": "Café, Doce",
     "description": "",
     "price": 41.5,
-    "imagePlaceholder": "assets/candles/candleCoffee.webp",
+    "imagePlaceholder": "assets/images/candles/candleCoffee.webp",
     "weightG": 200
   },
   {
@@ -128,7 +128,7 @@
     "fragrance": "Chocolate, Doce, Coco",
     "description": "",
     "price": 59.9,
-    "imagePlaceholder": "assets/candles/candleChocolat.webp",
+    "imagePlaceholder": "assets/images/candles/candleChocolat.webp",
     "weightG": 200
   },
   {
@@ -140,7 +140,7 @@
     "fragrance": "Chocolate, Doce, Coco, Café Expresso",
     "description": "",
     "price": 49.9,
-    "imagePlaceholder": "assets/candles/candleChocolat2.webp",
+    "imagePlaceholder": "assets/images/candles/candleChocolat2.webp",
     "weightG": 100
   },
   {
@@ -152,7 +152,7 @@
     "fragrance": "Lavanda, Calmaria",
     "description": "",
     "price": 39.9,
-    "imagePlaceholder": "assets/candles/candleNSANSPC.webp",
+    "imagePlaceholder": "assets/images/candles/candleNSANSPC.webp",
     "weightG": 100
   },
   {
@@ -163,7 +163,7 @@
     "fragrance": "Doce, Vibrante",
     "description": "Feito com carinho, não em escala. Por serem artesanais, alguns produtos podem levar até 3 dias úteis para produção,além do prazo de entrega.",
     "price": 62.9,
-    "imagePlaceholder": "assets/diffusors/diffuser.webp",
+    "imagePlaceholder": "assets/images/diffusors/diffuser.webp",
     "volumML": 10
   },
   {
@@ -174,7 +174,7 @@
     "fragrance": "Floral, Sofisticação",
     "description": "",
     "price": 62.9,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 10
   },
   {
@@ -185,7 +185,7 @@
     "fragrance": "Leveza, Elegância",
     "description": "",
     "price": 62.9,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 10
   },
   {
@@ -196,7 +196,7 @@
     "fragrance": "Bambu, Flor de Cerejeira",
     "description": "",
     "price": 15.0,
-    "imagePlaceholder": "assets/diffusors/diffuserCar.webp",
+    "imagePlaceholder": "assets/images/diffusors/diffuserCar.webp",
     "volumML": 8
   },
   {
@@ -207,7 +207,7 @@
     "fragrance": "Bambu, Flor de Cerejeira",
     "description": "",
     "price": 42.9,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 250
   },
   {
@@ -218,7 +218,7 @@
     "fragrance": "Bambu, Flor de Cerejeira",
     "description": "",
     "price": 37.9,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 250
   },
   {
@@ -229,7 +229,7 @@
     "fragrance": "Bambu, Flor de Cerejeira",
     "description": "",
     "price": 25.0,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 30
   },
   {
@@ -240,7 +240,7 @@
     "fragrance": "Bambu, Flor de Cerejeira",
     "description": "",
     "price": 20.0,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 25
   },
   {
@@ -251,7 +251,7 @@
     "fragrance": "Bambu, Flor de Cerejeira",
     "description": "",
     "price": 35.9,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 150
   },
   {
@@ -262,7 +262,7 @@
     "fragrance": "Bambu, Flor de Cerejeira",
     "description": "",
     "price": 39.9,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 150
   },
   {
@@ -273,7 +273,7 @@
     "fragrance": "Bambu, Flor de Cerejeira",
     "description": "",
     "price": 41.9,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 300
   },
   {
@@ -284,7 +284,7 @@
     "fragrance": "Bambu, Flor de Cerejeira",
     "description": "",
     "price": 35.0,
-    "imagePlaceholder": "assets/kits/kitDiffuserHomeSpray.webp",
+    "imagePlaceholder": "assets/images/kits/kitDiffuserHomeSpray.webp",
     "volumML": 250
   },
   {
@@ -296,7 +296,7 @@
     "fragrance": "Frescor, Leveza",
     "description": "",
     "price": 59.9,
-    "imagePlaceholder": "assets/candles/candleMassage.webp",
+    "imagePlaceholder": "assets/images/candles/candleMassage.webp",
     "weightG": 250
   },
   {
@@ -308,7 +308,7 @@
     "fragrance": "Sofisticação",
     "description": "",
     "price": 59.9,
-    "imagePlaceholder": "assets/candles/candleMassage.webp",
+    "imagePlaceholder": "assets/images/candles/candleMassage.webp",
     "weightG": 10
   },
   {
@@ -320,7 +320,7 @@
     "fragrance": "Aconchego, Doce",
     "description": "",
     "price": 59.9,
-    "imagePlaceholder": "assets/candles/candleMassage.webp",
+    "imagePlaceholder": "assets/images/candles/candleMassage.webp",
     "weightG": 10
   },
   {
@@ -332,7 +332,7 @@
     "fragrance": "Comfort Baby",
     "description": "",
     "price": 51.9,
-    "imagePlaceholder": "assets/candles/candleRevelation.webp",
+    "imagePlaceholder": "assets/images/candles/candleRevelation.webp",
     "weightG": 200
   },
   {
@@ -344,7 +344,7 @@
     "fragrance": "Cera de Coco",
     "description": "",
     "price": 20.0,
-    "imagePlaceholder": "assets/candles/candleBeer.webp",
+    "imagePlaceholder": "assets/images/candles/candleBeer.webp",
     "weightG": 150
   },
   {
@@ -356,7 +356,7 @@
     "fragrance": "Escolha do Cliente",
     "description": "",
     "price": 45.0,
-    "imagePlaceholder": "assets/candles/candleThree.webp",
+    "imagePlaceholder": "assets/images/candles/candleThree.webp",
     "weightG": 90
   },
   {
@@ -368,7 +368,7 @@
     "fragrance": "Sweet Floral",
     "description": "",
     "price": 70.0,
-    "imagePlaceholder": "assets/candles/candleBridgerton.webp",
+    "imagePlaceholder": "assets/images/candles/candleBridgerton.webp",
     "weightG": 80
   },
   {
@@ -380,7 +380,7 @@
     "fragrance": "Fresco, Marinho, Revigorante",
     "description": "",
     "price": 39.9,
-    "imagePlaceholder": "assets/candles/candleBlueOcean.webp",
+    "imagePlaceholder": "assets/images/candles/candleBlueOcean.webp",
     "weightG": 100
   },
   {
@@ -391,7 +391,7 @@
     "fragrance": "English Pear",
     "description": "",
     "price": 69.9,
-    "imagePlaceholder": "assets/candles/candleSecretForest.webp",
+    "imagePlaceholder": "assets/images/candles/candleSecretForest.webp",
     "weightG": 260
   },
   {
@@ -403,7 +403,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 35.0,
-    "imagePlaceholder": "assets/candles/christmas/candleChristmasAngel.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleChristmasAngel.webp",
     "weightG": 80
   },
   {
@@ -415,7 +415,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 25.9,
-    "imagePlaceholder": "assets/candles/christmas/candleChristmasBall.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleChristmasBall.webp",
     "weightG": 40
   },
   {
@@ -427,7 +427,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 29.9,
-    "imagePlaceholder": "assets/candles/christmas/candleChristmasCan.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleChristmasCan.webp",
     "weightG": 40
   },
   {
@@ -439,7 +439,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 31.9,
-    "imagePlaceholder": "assets/candles/christmas/candleDuoChristmas.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleDuoChristmas.webp",
     "weightG": 30
   },
   {
@@ -451,7 +451,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 14.9,
-    "imagePlaceholder": "assets/candles/christmas/candleMiniCan.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleMiniCan.webp",
     "weightG": 20,
     "bulkPricing": {
       "minQuantity": 10,
@@ -467,7 +467,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 12.9,
-    "imagePlaceholder": "assets/candles/christmas/candlePostcard.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candlePostcard.webp",
     "weightG": 20,
     "bulkPricing": {
       "minQuantity": 10,
@@ -483,7 +483,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 65.0,
-    "imagePlaceholder": "assets/candles/christmas/candleLuminary.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleLuminary.webp",
     "weightG": 200
   },
   {
@@ -495,7 +495,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 35.9,
-    "imagePlaceholder": "assets/candles/christmas/candleSagredFamily.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleSagredFamily.webp",
     "weightG": 20
   },
   {
@@ -507,7 +507,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 41.0,
-    "imagePlaceholder": "assets/candles/christmas/candleThree.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleThree.webp",
     "weightG": 40
   },
   {
@@ -519,7 +519,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 25.0,
-    "imagePlaceholder": "assets/candles/christmas/candleBubble.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleBubble.webp",
     "weightG": 40,
     "bulkPricing": {
       "minQuantity": 10,
@@ -535,7 +535,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 18.0,
-    "imagePlaceholder": "assets/candles/christmas/candleAngel2.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleAngel2.webp",
     "weightG": 40
   },
   {
@@ -547,7 +547,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 29.0,
-    "imagePlaceholder": "assets/candles/christmas/candleSpecialKit.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleSpecialKit.webp",
     "weightG": 60
   },
   {
@@ -559,7 +559,7 @@
     "fragrance": "Edição Limitada de Natal",
     "description": "",
     "price": 99.0,
-    "imagePlaceholder": "assets/candles/christmas/candleCeramic.webp",
+    "imagePlaceholder": "assets/images/candles/christmas/candleCeramic.webp",
     "weightG": 150
   },
   {
@@ -571,7 +571,7 @@
     "fragrance": "Escolha entre: Flor de Hibisco, Amora, Flor de Cerejeira, Bamboo, Marine, Chá Branco e Dream Gold",
     "description": "",
     "price": 34.9,
-    "imagePlaceholder": "assets/homeSprays/homeSprayPet.webp",
+    "imagePlaceholder": "assets/images/homeSprays/homeSprayPet.webp",
     "volumML": 300
   },
   {
@@ -583,7 +583,7 @@
     "fragrance": "Escolha entre: Flor de Hibisco, Amora, Flor de Cerejeira, Bamboo, Marine, Chá Branco e Dream Gold",
     "description": "",
     "price": 29.9,
-    "imagePlaceholder": "assets/homeSprays/homeSprayRefil.webp",
+    "imagePlaceholder": "assets/images/homeSprays/homeSprayRefil.webp",
     "volumML": 300
   },
   {
@@ -595,7 +595,7 @@
     "fragrance": "Escolha entre: Chá Branco e Flor de Figo",
     "description": "De R$ 49,90 por R$ 25,90. Poucas unidades disponíveis",
     "price": 25.9,
-    "imagePlaceholder": "assets/clearanceSale/candleMassage.webp",
+    "imagePlaceholder": "assets/images/clearanceSale/candleMassage.webp",
     "weightG": ""
   },
   {
@@ -607,7 +607,7 @@
     "fragrance": "Escolha entre: Chá Branco, Morango com Chantily e Lavanda",
     "description": "De R$ 62,90 por R$ 49,90. Poucas unidades disponíveis. O kit acompanha 1 difusor, 1 blister com 6 pastilhas e 4 mini velas rechaud.",
     "price": 49.9,
-    "imagePlaceholder": "assets/clearanceSale/kitBigDiffusers.webp",
+    "imagePlaceholder": "assets/images/clearanceSale/kitBigDiffusers.webp",
     "weightG": ""
   },
   {
@@ -619,7 +619,7 @@
     "fragrance": "Escolha entre: Chá Branco, Morango com Chantily e Lavanda",
     "description": "De R$ 52,90 por R$ 39,90. Poucas unidades disponíveis. O kit acompanha 1 difusor, 1 blister com 6 pastilhas e 4 mini velas rechaud.",
     "price": 39.9,
-    "imagePlaceholder": "assets/clearanceSale/kitSmallDiffusers.webp",
+    "imagePlaceholder": "assets/images/clearanceSale/kitSmallDiffusers.webp",
     "weightG": ""
   },
   {
@@ -631,7 +631,7 @@
     "fragrance": "Escolha entre: Amora, Flor de Cerejeira e Bambu",
     "description": "De R$ 29,90 por R$ 15,00. Temos apenas refis para aromas de reposição disponíveis com 40% off. Válido somente para unidades prontas.",
     "price": 15.0,
-    "imagePlaceholder": "assets/clearanceSale/diffusers.webp",
+    "imagePlaceholder": "assets/images/clearanceSale/diffusers.webp",
     "volumML": 150
   },
   {
@@ -643,7 +643,7 @@
     "fragrance": "Escolha entre: Amora, Flor de Cerejeira e Bambu",
     "description": "De R$ 34,90 por R$ 21,00. Temos apenas refis para aromas de reposição disponíveis com 40% off. Válido somente para unidades prontas.",
     "price": 21.0,
-    "imagePlaceholder": "assets/clearanceSale/diffusers.webp",
+    "imagePlaceholder": "assets/images/clearanceSale/diffusers.webp",
     "volumML": 250
   }
 ]

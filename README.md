@@ -84,6 +84,33 @@ ng serve
 
 Access the application in the browser at `http://localhost:4200`.
 
+### Visual Indentity
+
+### Colors
+
+| Name Color | Hex | Application |
+|-----------------|--------|----------------|
+| Clean 100 | `#f8fbff` | Background input, Clean 100 & Clean 200 linear gradient |
+| Clean 200 | `#eef6ff` | Background hero, Clean 100 & Clean 200 linear gradient |
+| Blue 100 | `#dbeafe` | Border input |
+| Blue 200 | `#bfdbfe` | N/A | 
+| Blue 300 | `#93c5fd` | N/A |
+| Blue 400 | `#60a5fa` | Focus input & navbar hover |
+| Blue 500 | `#2563eb` | Modals, textarea background, buttons & details |
+| Blue 500/2 | `#1d4ed8` | Spinner loading, prices & hero |
+| Blue Ocean | `#38bdf8` | N/A |
+| Ink | `#0f172a` | Contact list, input & header navigation |
+| White | `#ffffff` | Background website, background forms, background cards & background search |
+| Black | `#000000` | Texts & titles |
+| Silver | `#8c8c8c` | Subtitles & informations |
+| Green | `#22c55e` & `#e7fff0` | Successful message |
+| Red | `#ef4444` & `#ffe3e3` | Error message |
+| Dark Silver | `#6b4a3a1f` & `#6b4a3a2e` | Shadow & hover shadow |
+
+### Fonts
+
+This application uses `Segoe UI, Tahoma, Geneva, Verdana, sans-serif` fonts.
+
 ### Integration
 
 | System | Function |
