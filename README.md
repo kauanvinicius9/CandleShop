@@ -1,7 +1,4 @@
-<h1>
-   <img src="./src/assets/logoRevivaIconWhite512x512.svg" alt="Logo Reviva" width="45" align="left" />
-   <span>Technical Documentation - CandleShop</span>
-</h1>
+## Technical Documentation - CandleShop
 
 > [!IMPORTANT]
 **Reviva Ateliê** adopts principles of minimization and transparency in the processing of personal data, in accordance with the **General Data Protection Law (LGPD)** - Law No. **13.709/2018**.
