@@ -1,6 +1,6 @@
 <h1>
    <img src="./src/assets/logoRevivaIconWhite512x512.svg" alt="Logo Reviva" width="45" align="left" />
-   <span>CandleShop Project Documentation</span>
+   <span>Technical Documentation - CandleShop</span>
 </h1>
 
 > [!IMPORTANT]
