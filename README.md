@@ -16,7 +16,7 @@
 
 ## Rights of Use
 
-All source code, visual identity, logo, product photographs, descriptions, and graphic materials displayed on the platform are the property of **Reviva Ateliê | Velas & Aromas** or used under **license / authorization from their respective holders.
+All source code, visual identity, logo, product photographs, descriptions, and graphic materials displayed on the platform are the property of **Reviva Ateliê | Velas & Aromas** or used under **license / authorization** from their respective holders.
 
 Reproduction, distribution, modification, or commercial use of any visual or textual content of the store is **prohibited** without prior and express authorization.
 
