@@ -366,7 +366,7 @@
     "name": "Trio de Velas",
     "category": "vela",
     "fragrance": "Escolha do Cliente",
-    "description": "",
+    "description": "O kit acompanha 3 velas artesanais de 40g cada caixa kraft com visor transparente, palha bordô, laço em barbante natalino e pingente dourado.",
     "price": 45.0,
     "imagePlaceholder": "assets/images/candles/candleThree.webp",
     "weightG": 90
@@ -414,7 +414,7 @@
     "name": "Vela Decorativa Anjo de Natal",
     "category": "vela",
     "fragrance": "Edição Limitada de Natal",
-    "description": "",
+    "description": "Acompanha um mini terço embalado em caixinhas prontas para presentear e abençoar quem você ama.",
     "price": 35.0,
     "imagePlaceholder": "assets/images/candles/christmas/candleChristmasAngel.webp",
     "weightG": 80
@@ -438,7 +438,7 @@
     "name": "Latinhas Natalinas Charmosas",
     "category": "vela",
     "fragrance": "Edição Limitada de Natal",
-    "description": "",
+    "description": "Velas embaladas em saquinhos de organza e com pingente natalino para dar o toque final.",
     "price": 29.9,
     "imagePlaceholder": "assets/images/candles/christmas/candleChristmasCan.webp",
     "weightG": 40
@@ -506,7 +506,7 @@
     "name": "Sagrada Família",
     "category": "kit",
     "fragrance": "Edição Limitada de Natal",
-    "description": "",
+    "description": "O kit acompanha 1 vela Sagrada Família em um castiçal de vidro 'Feliz Natal'. Embalagem presenteável: Caixa branca com visor transparente: Palha decorativa e laço de fitta vermelho.",
     "price": 35.9,
     "imagePlaceholder": "assets/images/candles/christmas/candleSagredFamily.webp",
     "weightG": 20
@@ -546,7 +546,7 @@
     "name": "Lembrança Vela de Anjo",
     "category": "vela",
     "fragrance": "Edição Limitada de Natal",
-    "description": "",
+    "description": "Vela embalada em saquinho de organza natalino.",
     "price": 18.0,
     "imagePlaceholder": "assets/images/candles/christmas/candleAngel2.webp",
     "weightG": 40
