@@ -50,7 +50,7 @@
         transition: background-color 0.2s ease, color 0.2s ease;
 
         &:hover {
-            background: rgba(0,0,0,0.06);
+            background: #0000000f;
             color: $color-black;
         }
     }

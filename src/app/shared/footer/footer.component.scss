@@ -1,7 +1,7 @@
 .footer {
   background-color: #f7f4ef;
   color: #2c2825;
-  border-top: 1px solid rgba(44, 40, 37, 0.1);
+  border-top: 1px solid #2c28251a;
   margin-top: 4rem;
 
   &__grid {
@@ -73,7 +73,7 @@
   }
 
   &__bottom {
-    border-top: 1px solid rgba(44, 40, 37, 0.1);
+    border-top: 1px solid #2c28251a;
     padding: 1.25rem 1rem;
     font-size: 0.82rem;
     color: #6e665f;

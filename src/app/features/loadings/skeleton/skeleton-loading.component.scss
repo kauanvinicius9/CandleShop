@@ -50,7 +50,7 @@
 
 .skeleton-box {
     border-radius: $radius-sm;
-    background: linear-gradient(90deg, rgba(0,0,0,0.06) 25%, rgba(0,0,0,0.12) 50%, rgba(0,0,0,0.06) 75%);
+    background: linear-gradient(90deg, #0000000f 25%, #0000001f 50%, #0000000f 75%);
     background-size: 200% 100%;
     animation: shimmer 1.5s infinite ease-in-out;
 
