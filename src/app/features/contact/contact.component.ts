@@ -1,9 +1,18 @@
 import { Component, signal } from "@angular/core";
 import { EmailService } from "../../core/services/email.service";
-import { FormBuilder, FormGroup, ReactiveFormsModule, Validators, AbstractControl, ValidationErrors } from "@angular/forms";
+import {
+  FormBuilder,
+  FormGroup,
+  ReactiveFormsModule,
+  Validators,
+  AbstractControl,
+  ValidationErrors,
+} from "@angular/forms";
 import { ConfirmationModalComponent } from "../../confirmation-modal.component";
 
-function noWhiteSpaceValidator(control: AbstractControl): ValidationErrors | null {
+function noWhiteSpaceValidator(
+  control: AbstractControl,
+): ValidationErrors | null {
   if (!control.value) {
     return null;
   }
@@ -16,7 +25,7 @@ function noWhiteSpaceValidator(control: AbstractControl): ValidationErrors | nul
   standalone: true,
   imports: [ReactiveFormsModule, ConfirmationModalComponent],
   templateUrl: "./contact.component.html",
-  styleUrl: "./contact.component.scss"
+  styleUrl: "./contact.component.scss",
 })
 export class ContactComponent {
   readonly submitted = signal(false);
@@ -26,17 +35,39 @@ export class ContactComponent {
   readonly contactForm: FormGroup;
 
   // Regex rígido de e-mail
-  private readonly emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+  private readonly emailRegex =  /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
   constructor(
     private readonly formBuilder: FormBuilder,
-    private readonly emailService: EmailService
+    private readonly emailService: EmailService,
   ) {
     // Validação de inputs
     this.contactForm = this.formBuilder.group({
-      name: ["", [Validators.required, Validators.minLength(3), Validators.maxLength(100), noWhiteSpaceValidator]],
-      email: ["", [Validators.required, Validators.pattern(this.emailRegex)]],
-      message: ["", [Validators.required, Validators.minLength(10), Validators.maxLength(1000), noWhiteSpaceValidator]]
+      name: [
+        "",
+        [
+          Validators.required,
+          Validators.minLength(3),
+          Validators.maxLength(100),
+          noWhiteSpaceValidator,
+        ],
+      ],
+
+      email: ["", [
+        Validators.required,
+        Validators.pattern(
+          this.emailRegex
+        )
+      ]
+    ],
+
+      message: ["", [
+          Validators.required,
+          Validators.minLength(10),
+          Validators.maxLength(1000),
+          noWhiteSpaceValidator,
+        ],
+      ],
     });
   }
 
@@ -53,11 +84,12 @@ export class ContactComponent {
   }
 
   handleConfirm(): void {
-    this.showConfirmModal.set(false); this.submit(); 
+    this.showConfirmModal.set(false);
+    this.submit();
   }
 
-  handleCancel(): void { 
-    this.showConfirmModal.set(false); 
+  handleCancel(): void {
+    this.showConfirmModal.set(false);
   }
 
   submit(): void {
@@ -70,10 +102,11 @@ export class ContactComponent {
     }
 
     const rawData = this.contactForm.getRawValue();
-    const data = { 
-      name: rawData.name?.trim(), 
-      email: rawData.email?.trim(), 
-      message: rawData.message?.trim()};
+    const data = {
+      name: rawData.name?.trim(),
+      email: rawData.email?.trim(),
+      message: rawData.message?.trim(),
+    };
 
     this.sending.set(true);
     this.emailService.sendEmail(data).subscribe({
@@ -95,7 +128,7 @@ export class ContactComponent {
         setTimeout(() => {
           this.errorMessage.set(false);
         }, 4000);
-      }
+      },
     });
   }
 }

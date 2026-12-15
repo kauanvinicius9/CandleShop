@@ -19,12 +19,14 @@ export class ProductCardComponent {
   get categoryLabel(): string {
     const labels: Record<string, string> = { 
       vela: "Vela", 
-      "homespray": "Home Spray", 
+      homespray: "Home Spray", 
       kit: "Kit",
       difusor: "Difusor" 
     };
       
-    return labels[this.product.category] ?? this.product.category;
+    return labels[
+      this.product.category
+    ] ?? this.product.category;
   }
 
   openModal(): void { 

@@ -21,7 +21,12 @@ export class ProductsComponent implements OnInit, OnDestroy {
   readonly isFiltering = signal(false);
   readonly skeletonItems = [1, 2, 3, 4, 5];
 
-  readonly showLoading = computed(() => this.isLoading() || this.isSearching() || this.isFiltering());
+  readonly showLoading = computed(() => 
+    this.isLoading() || 
+    this.isSearching() || 
+    this.isFiltering()
+  );
+
   private searchTimeout: ReturnType<typeof setTimeout> | null = null; 
   private filterTimeout: ReturnType<typeof setTimeout> | null = null;
 
@@ -70,7 +75,9 @@ export class ProductsComponent implements OnInit, OnDestroy {
     { value: "queima-de-estoque", label: "Queima de Estoque" }
   ];
 
-  constructor(private readonly productService: ProductService) {}
+  constructor(
+    private readonly productService: ProductService
+  ) {}
 
   ngOnInit(): void {
     this.loadProducts();

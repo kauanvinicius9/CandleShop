@@ -8,7 +8,9 @@ import { Component, input, output } from "@angular/core";
 })
 export class ProductSearchComponent {
     readonly query = input<string>("");
-    readonly placeholder = input<string>("Buscar por produto, aroma ou código...");
+    readonly placeholder = input<string>(
+        "Buscar por produto, aroma ou código..."
+    );
 
     readonly queryChange = output<string>();
     readonly clearSearch = output<void>();

@@ -12,7 +12,13 @@
     </nav>
     
     <div class="header__actions">
-      <button type="button" class="header__toggle" [class.active]="isMenuOpen()" (click)="toggleMenu()"aria-label="Alternar menu de navegação">
+      <button 
+        type="button" 
+        class="header__toggle" 
+        [class.active]="isMenuOpen()" 
+        (click)="toggleMenu()"
+        aria-label="Alternar menu de navegação"
+      >
         <span></span>
         <span></span>
         <span></span>

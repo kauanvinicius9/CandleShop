@@ -24,11 +24,16 @@ export class AppComponent implements OnInit, OnDestroy {
 
     if (document.readyState === "complete") {
       // Intervalo para o overlay não piscar de forma seca
-      this.fallbackTimer = setTimeout(() => this.isAppLoading.set(false), 250);
+      this.fallbackTimer = setTimeout(() => 
+        this.isAppLoading.set(false), 250);
     } else {
-      window.addEventListener("load", this.onWindowLoad, { once: true });
+      window.addEventListener(
+        "load", this.onWindowLoad, { once: true }
+      );
       // Se algum recurso de fora demorar ou falhar
-      this.fallbackTimer = setTimeout(() => this.isAppLoading.set(false), 2500);
+      this.fallbackTimer = setTimeout(() => 
+        this.isAppLoading.set(false), 2500
+      );
     }
   }
 
