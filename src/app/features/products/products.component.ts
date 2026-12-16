@@ -68,19 +68,58 @@ export class ProductsComponent implements OnInit, OnDestroy {
 
   // Produtos separados por coleções e categorias
   readonly filters: { value: FilterType; label: string }[] = [
-    { value: "todos", label: "Todos os Produtos" },
-    { value: "vela", label: "Todas as Velas" },
-    { value: "natal", label: "Coleção Natal 2026" },
-    { value: "sugarberry", label: "Coleção Sugar Berry" },
-    { value: "gourmet", label: "Coleção Gourmet" },
-    { value: "entretampos", label: "Coleção Entretampos" },
-    { value: "especiais", label: "Coleção Especiais" },
-    { value: "lembrancas", label: "Coleção Lembranças" },
-    { value: "fe", label: "Coleção Fé" },
-    { value: "homespray", label: "Home Sprays" },
-    { value: "kit", label: "Kits" },
-    { value: "difusor", label: "Difusores" },
-    { value: "queima-de-estoque", label: "Queima de Estoque" }
+    { 
+      value: "todos", 
+      label: "Todos os Produtos"
+    },
+    { 
+      value: "vela", 
+      label: "Todas as Velas" 
+    },
+    { 
+      value: "natal", 
+      label: "Coleção Natal 2026" 
+    },
+    { 
+      value: "sugarberry", 
+      label: "Coleção Sugar Berry" 
+    },
+    { 
+      value: "gourmet", 
+      label: "Coleção Gourmet" 
+    },
+    { 
+      value: "entretampos", 
+      label: "Coleção Entretampos" 
+    },
+    { 
+      value: "especiais", 
+      label: "Coleção Especiais" 
+    },
+    { 
+      value: "lembrancas", 
+      label: "Coleção Lembranças" 
+    },
+    { 
+      value: "fe", 
+      label: "Coleção Fé" 
+    },
+    { 
+      value: "homespray", 
+      label: "Home Sprays" 
+    },
+    { 
+      value: "kit", 
+      label: "Kits" 
+    },
+    { 
+      value: "difusor", 
+      label: "Difusores" 
+    },
+    { 
+      value: "queima-de-estoque", 
+      label: "Queima de Estoque" 
+    }
   ];
 
   constructor(

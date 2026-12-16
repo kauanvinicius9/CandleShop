@@ -15,7 +15,9 @@ export class AppComponent implements OnInit, OnDestroy {
   readonly isAppLoading = signal(true);
   private fallbackTimer?: ReturnType<typeof setTimeout>;
   private readonly onWindowLoad = (): void => {
-    clearTimeout(this.fallbackTimer);
+    clearTimeout(
+      this.fallbackTimer
+    );
     this.isAppLoading.set(false);
   };
 
@@ -38,7 +40,12 @@ export class AppComponent implements OnInit, OnDestroy {
   }
 
   ngOnDestroy(): void {
-    window.removeEventListener("load", this.onWindowLoad);
-    clearTimeout(this.fallbackTimer);
+    window.removeEventListener(
+      "load",
+      this.onWindowLoad
+    );
+    clearTimeout(
+      this.fallbackTimer
+    );
   }
 }

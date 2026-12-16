@@ -1,13 +1,6 @@
 import { Component, signal } from "@angular/core";
 import { EmailService } from "../../core/services/email.service";
-import {
-  FormBuilder,
-  FormGroup,
-  ReactiveFormsModule,
-  Validators,
-  AbstractControl,
-  ValidationErrors,
-} from "@angular/forms";
+import { FormBuilder, FormGroup, ReactiveFormsModule, Validators, AbstractControl, ValidationErrors } from "@angular/forms";
 import { ConfirmationModalComponent } from "../../confirmation-modal.component";
 
 function noWhiteSpaceValidator(

@@ -43,8 +43,10 @@ export class HomeComponent implements OnInit {
       .getAll()
       .pipe(finalize(() => this.isLoading.set(false)))
       .subscribe({
-        next: (products) => this.featuredProducts.set(products.slice(0,4)),
+        next: (products) => this.featuredProducts.set(
+          products.slice(0,4)
+        ),
         error: (err) => console.error("Erro ao carregar produtos em destaque:", err)
-      })
+    })
   }
 }

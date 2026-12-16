@@ -38,7 +38,8 @@ export class ProductCardComponent {
   }
 
   handleConfirm(): void { 
-    this.showConfirmModal.set(false); this.redirectToWhatsApp(); 
+    this.showConfirmModal.set(false); 
+    this.redirectToWhatsApp(); 
   }
 
   // Redirecionamento ao WhatsApp com mensagem pronta e dinâmica

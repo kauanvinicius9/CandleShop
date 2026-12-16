@@ -14,7 +14,9 @@ export class HeaderComponent {
 
   // Menu responsivo
   toggleMenu(): void { 
-    this.isMenuOpen.update(open => !open); 
+    this.isMenuOpen.update(
+      open => !open
+    ); 
   }
   
   closeMenu(): void { 

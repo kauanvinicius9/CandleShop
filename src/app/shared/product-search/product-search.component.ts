@@ -17,7 +17,9 @@ export class ProductSearchComponent {
 
     onInput(event: Event): void {
         const inputEl = event.target as HTMLInputElement;
-        this.queryChange.emit(inputEl.value);
+        this.queryChange.emit(
+            inputEl.value
+        );
     }
 
     onClear(): void {
