@@ -25,18 +25,18 @@
     <form class="contact__form" [formGroup]="contactForm">
       
       @if (submitted()) { 
-        <p class="contact__success">Mensagem enviada. Retornaremos em breve</p> 
+        <p class="contact__success">Mensagem enviada. Retornaremos em breve.</p> 
       }
 
       @if (errorMessage()) { 
-        <p class="contact__error">Erro ao enviar mensagem</p> 
+        <p class="contact__error">Erro ao enviar mensagem. Tente novamente mais tarde.</p> 
       }
 
       <div class="field">
         <label for="contact-name">Nome</label>
         <input id="contact-name" type="text" formControlName="name" placeholder="Seu nome">
         @if (f['name'].touched && f['name'].invalid) { 
-          <span class="field__error">Informe seu nome (mínimo de 3 caracteres)</span> 
+          <span class="field__error">Informe seu nome (mínimo de 3 caracteres).</span> 
         }
       </div>
 
@@ -44,7 +44,7 @@
         <label for="contact-email">E-mail</label>
         <input id="contact-email" type="email" formControlName="email" placeholder="voce@dominio.com">
         @if (f['email'].touched && f['email'].invalid) { 
-          <span class="field__error">Informe um e-mail válido. Ex: email&#64;dominio.com</span> 
+          <span class="field__error">Informe um e-mail válido. Ex: email&#64;dominio.com.</span> 
         }
       </div>
 
@@ -58,7 +58,7 @@
         >
         </textarea>
         @if (f['message'].touched && f['message'].invalid) { 
-          <span class="field__error">Sua mensagem precisa ter pelo menos 10 caracteres válidos</span> 
+          <span class="field__error">Sua mensagem precisa ter pelo menos 10 caracteres válidos.</span> 
         }
       </div>
 
