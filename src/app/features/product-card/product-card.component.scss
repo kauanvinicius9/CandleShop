@@ -1,5 +1,10 @@
 @use "../../../styles.scss" as *;
 
+:host {
+  display: flex;
+  height: 100%;
+}
+
 .product-card {
   display: flex;
   flex-direction: column;
@@ -8,6 +13,8 @@
   border-radius: $radius-md;
   box-shadow: $shadow-soft;
   transition: transform .2s ease, box-shadow .2s ease;
+  height: 100%;
+  width: 100%;
 
   &:hover {
     box-shadow: $shadow-hover;
@@ -37,40 +44,52 @@
     color: $color-silver;
     font-size: 0.85rem;
     margin-top: 4px;
+    margin-bottom: 12px;
   }
-
+  
   &__body {
     display: flex;
     flex: 1;
     flex-direction: column;
-    padding: 18px;
+    gap: 6px;
+    padding: 16px;
   }
-
+  
   &__name {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     color: $color-black;
-    line-height: 1.4;
-    margin-top: 10px;
+    line-height: 1.35;
+    margin: 4px 0 0;
   }
-
+  
   &__fragrance {
-    min-height: 38px;
-    color: $color-silver;
-    font-size: .85rem;
-    margin: 6px 0;
-  }
-
-  &__description {
     color: $color-silver;
     font-size: 0.85rem;
-    margin-bottom: 12px;
+    margin: 0;
+  }
+  
+  &__description {
+    background: #00000008;
+    border-radius: $radius-sm;
+    padding: 10px;
+    color: $color-silver;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin: 2px 0 8px;
+  }
+  
+  &__footer {
+    display: flex;
+    flex-direction: column;
+    margin-top: auto;
+    padding-top: 4px;
   }
 
   &__price-container {
     display: flex;
     flex-direction: column;
-    gap: 4px;
-    margin: 8px 0;
+    gap: 3px;
+    margin: 0;
   }
 
   &__price {
@@ -97,7 +116,6 @@
     justify-content: center;
     align-items: center;
     width: 100%;
-    margin-top: auto;
     padding: 10px;
     border-radius: $radius-sm;
     background: $color-blue-500;

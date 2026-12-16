@@ -9,12 +9,18 @@ export class ProductService {
   private readonly products: Product[] = productsData as Product[]
 
   getAll(): Observable<Product[]> { 
-    return of(this.products).pipe(
+    return of(
+      this.products
+    ).pipe(
       delay(1000)
     ); 
   }
   
   getById(id: number): Observable<Product | undefined> { 
-    return of(this.products.find((product) => product.id === id)); 
+    return of(
+      this.products.find(
+        (product) => product.id === id
+      )
+    ); 
   }
 }

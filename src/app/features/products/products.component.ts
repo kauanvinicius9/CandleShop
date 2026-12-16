@@ -35,7 +35,10 @@ export class ProductsComponent implements OnInit, OnDestroy {
   readonly searchQuery = signal<string>("");
 
   readonly filteredProducts = computed(() => {
-    const query = this.normalizeText(this.searchQuery().trim());
+    const query = this.normalizeText(
+      this.searchQuery().trim()
+    );
+
     const products = this.allProducts();
 
     // Procura em todos os produtos por nome, SKU ou aroma quando há busca ativa
@@ -53,9 +56,14 @@ export class ProductsComponent implements OnInit, OnDestroy {
     // Filtragem de produtos, velas, homesprays, difusores e kits
     if (filter === "todos") return this.allProducts();
     if (filter === "vela" || filter === "homespray" || filter === "difusor" || filter === "kit") {
-      return products.filter((p) => p.category === filter);
+      return products.filter(
+        (product) => product.category === filter
+      );
     }
-    return products.filter((p) => p.collection === filter)
+    
+    return products.filter(
+      (product) => product.collection === filter
+    )
   });
 
   // Produtos separados por coleções e categorias
@@ -151,14 +159,18 @@ export class ProductsComponent implements OnInit, OnDestroy {
 
   private clearSearchTimeout(): void {
     if (this.searchTimeout) {
-      clearTimeout(this.searchTimeout);
+      clearTimeout(
+        this.searchTimeout
+      );
       this.searchTimeout = null;
     }
   }
 
   private clearFilterTimeout(): void {
     if (this.filterTimeout) {
-      clearTimeout(this.filterTimeout);
+      clearTimeout(
+        this.filterTimeout
+      );
       this.filterTimeout = null
     }
   }
