@@ -23,13 +23,21 @@
 
     <div class="products__filters">
       @for (filter of filters; track filter.value) {
-        <button class="products__filter" [class.is-active]="activeFilter() === filter.value" (click)="setFilter(filter.value)">
+        <button 
+          class="products__filter" 
+          [class.is-active]="activeFilter() === filter.value" 
+          (click)="setFilter(filter.value)"
+        >
           {{ filter.label }}
         </button>
       }
     </div>
 
-    <app-product-search [query]="searchQuery()" (queryChange)="onSearchChange($event)" (clearSearch)="clearSearch()"/>
+    <app-product-search 
+      [query]="searchQuery()" 
+      (queryChange)="onSearchChange($event)" 
+      (clearSearch)="clearSearch()"
+    />
 
     <div class="products__grid">
       @if (showLoading()) {

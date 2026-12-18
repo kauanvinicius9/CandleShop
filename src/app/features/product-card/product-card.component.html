@@ -28,10 +28,20 @@
         }
       </div>
   
-      @if (product.volumML) { <p class="product-card__weight">{{ product.volumML }}ml</p> }
-      @if (product.weightG) { <p class="product-card__weight">{{ product.weightG }}g</p> }
+      @if (product.volumML) { 
+        <p class="product-card__weight">{{ product.volumML }}ml</p> 
+      }
+      @if (product.weightG) {
+        <p class="product-card__weight">{{ product.weightG }}g</p> 
+      }
   
-      <button class="product-card__button" type="button" (click)="openModal()">Comprar via WhatsApp</button>
+      <button 
+        class="product-card__button" 
+        type="button" 
+        [attr.aria-label]="whatsAppAriaLabel"
+        (click)="openModal()">
+          Comprar via WhatsApp
+      </button>
     </div>
   </div>
 </article>

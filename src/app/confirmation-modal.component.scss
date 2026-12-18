@@ -49,7 +49,7 @@ dialog:not([open]) {
         transition: 0.3s ease;
     }
 
-    .btn-primary {
+    .button-primary {
         background: $color-blue-500;
         color: $color-white;
         transition: 0.3s ease;
@@ -61,7 +61,7 @@ dialog:not([open]) {
         }
     }
 
-    .btn-secondary {
+    .button-secondary {
         background: $color-white;
         color: $color-blue-500;
         border: 2px solid $color-blue-500;

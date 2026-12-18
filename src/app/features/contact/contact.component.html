@@ -65,8 +65,9 @@
       <button 
         type="button" 
         (click)="openModal()" 
+        aria-label="Enviar mensagem para o Reviva Ateliê"
         [disabled]="sending() || contactForm.invalid" 
-        class="btn__send_message"
+        class="button__send_message"
       >
         {{ sending() 
           ? "Enviando..."

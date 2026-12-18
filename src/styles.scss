@@ -67,7 +67,7 @@ button {
   padding: 0 24px;
 }
 
-.btn {
+.button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -82,7 +82,7 @@ button {
   }
 }
 
-.btn-primary {
+.button-primary {
   background: $color-blue-500;
   color: $color-white;
   box-shadow: $shadow-soft;
@@ -93,7 +93,7 @@ button {
   }
 }
 
-.btn-outline {
+.button-outline {
   background: transparent;
   border: 1.5px solid $color-blue-500;
   color: $color-blue-500;
@@ -103,7 +103,7 @@ button {
   }
 }
 
-.btn-danger {
+.button-danger {
   background: transparent;
   color: $color-danger;
 }

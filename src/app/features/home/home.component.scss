@@ -88,8 +88,8 @@
   }
 }
 
-.btn_primary,
-.btn_outline {
+.button_primary,
+.button_outline {
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -97,7 +97,7 @@
   transition: .3s ease;
 }
 
-.btn_primary {
+.button_primary {
   padding: 13px 25px;
   background: $color-blue-500;
   color: $color-white;
@@ -108,7 +108,7 @@
   }
 }
 
-.btn_outline {
+.button_outline {
   padding: 11px 25px;
   border: 2px solid $color-blue-500;
   border-radius: $radius-sm;
@@ -183,8 +183,8 @@
     }
   }
 
-  .btn_primary,
-  .btn_outline {
+  .button_primary,
+  .button_outline {
     width: 100%;
   }
 

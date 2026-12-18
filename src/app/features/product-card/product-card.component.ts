@@ -16,6 +16,11 @@ export class ProductCardComponent {
   readonly showConfirmModal = signal<boolean>(false);
   private readonly whatsappNumber = "5519999582649"; 
 
+  // Concatenação de texto com o nome do produto escolhido
+  get whatsAppAriaLabel(): string {
+    return `Comprar o produto ${this.product.name} via WhatSapp`;
+  }
+
   get categoryLabel(): string {
     const labels: Record<string, string> = { 
       vela: "Vela", 
