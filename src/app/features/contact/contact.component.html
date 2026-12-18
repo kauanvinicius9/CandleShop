@@ -13,7 +13,8 @@
         <li>
           <a 
             href="https://www.instagram.com/revivavelascampinas?igsh=MWp0M2VsYnloa3k5Mw==" 
-            target="_blank" 
+            target="_blank"
+            aria-label="Visite nosso instagram"
             rel="noopener noreferrer"
           >
             <strong>Instagram:</strong> &#64;revivavelascampinas
@@ -34,7 +35,12 @@
 
       <div class="field">
         <label for="contact-name">Nome</label>
-        <input id="contact-name" type="text" formControlName="name" placeholder="Seu nome">
+        <input 
+          id="contact-name" 
+          type="text" 
+          formControlName="name" 
+          placeholder="Seu nome"
+        >
         @if (f['name'].touched && f['name'].invalid) { 
           <span class="field__error">Informe seu nome (mínimo de 3 caracteres).</span> 
         }
@@ -42,7 +48,12 @@
 
       <div class="field">
         <label for="contact-email">E-mail</label>
-        <input id="contact-email" type="email" formControlName="email" placeholder="voce@dominio.com">
+        <input
+          id="contact-email" 
+          type="email" 
+          formControlName="email" 
+          placeholder="voce@dominio.com"
+        >
         @if (f['email'].touched && f['email'].invalid) { 
           <span class="field__error">Informe um e-mail válido. Ex: email&#64;dominio.com.</span> 
         }
