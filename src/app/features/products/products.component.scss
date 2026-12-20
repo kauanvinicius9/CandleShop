@@ -109,14 +109,25 @@
       flex-wrap: nowrap;
       justify-content: flex-start;
       overflow-x: auto;
+      padding-right: 32px;
       padding-bottom: 6px;
       margin-bottom: 20px;
+      scrollbar-width: none;  
       -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
-
-      &::-webkit-scrollbar {
-        display: none;
-      }
+      -webkit-mask-image: linear-gradient(
+          to right,
+        #0000 0%,
+        #000 25px,
+        #000 calc(100% - 25px),
+        #0000 100%
+      );
+      mask-image: linear-gradient(
+          to right,
+      #0000 0%,
+      #000 25px,
+      #000 calc(100% - 25px),
+      #0000 100%
+      );
     }
 
     &__filter {
