@@ -44,24 +44,24 @@
     display: flex;
     gap: 10px;
 
-    img {
-      width: 20px;
-      transition: 0.5s ease;
-      filter: brightness(0)
-               saturate(100%)
-               invert(60%)
-               sepia(0%)
-               hue-rotate(201deg)
-               brightness(91%)
-               contrast(88%);
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      color: #5c554f;
+      transition: color 0.25s ease, background-color 0.25s ease;
 
       &:hover {
-        filter: invert(29%) 
-                 sepia(93%) 
-                 saturate(2680%) 
-                 hue-rotate(213deg) 
-                 brightness(96%) 
-                 contrast(94%);
+        color: #6e4730;
+        background-color: #2c28250d;
+      }
+
+      svg {
+        width: 20px;
+        height: 20px;
       }
     }
   }

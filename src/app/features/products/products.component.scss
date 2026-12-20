@@ -6,8 +6,9 @@
   &__filters {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 32px;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 28px;
   }
 
   &__empty {
@@ -18,15 +19,26 @@
   }
 
   &__filter {
-    padding: 10px 20px;
+    padding: 8px 16px;
     border-radius: $radius-sm;
+    border: 1px solid $border;
     background: $color-white;
     color: $color-blue-500-2;
-    box-shadow: $shadow-soft;
-    transition: .3s ease;
+    font-size: 0.92rem;
+    font-weight: 500;
+    cursor: pointer;
     white-space: nowrap;
+    transition: border-color 0.2s ease, 
+                        background-color 0.2s ease, 
+                        color 0.2s ease;
+
+    &:hover {
+      border-color: $color-blue-500-2;
+      background: #00000006;
+    }
 
     &.is-active {
+      border-color: $color-blue-500-2;
       background: $color-blue-500-2;
       color: $color-white;
     }
@@ -53,9 +65,9 @@
   gap: 3px;
   margin-bottom: 30px;
   background: $color-white;
-  box-shadow: $shadow-soft;
-  padding: 13px 20px;
+  border: 1px solid $border;
   border-radius: $radius-sm;
+  padding: 14px 20px;
 
   &__title {
     color: $color-blue-500;
@@ -74,8 +86,7 @@
     padding: 40px 0 60px;
 
     &__filters {
-      justify-content: center;
-      gap: 10px;
+      gap: 8px;
     }
 
     &__grid {
@@ -95,13 +106,23 @@
     padding: 32px 0 48px;
 
     &__filters {
-      justify-content: center;
-      margin-bottom: 24px;
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
     }
 
     &__filter {
-      padding: 9px 18px;
-      font-size: .9rem;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      flex-shrink: 0;
     }
 
     &__grid {
@@ -113,18 +134,6 @@
 @media (max-width: 480px) {
   .products {
     padding: 24px 0 40px;
-
-    &__filters {
-      flex-direction: column;
-      align-items: stretch;
-      gap: 10px;
-    }
-
-    &__filter {
-      width: 100%;
-      text-align: center;
-      padding: 10px 16px;
-    }
 
     &__grid {
       grid-template-columns: 1fr;
@@ -138,7 +147,7 @@
   }
 
   .section-subtitle {
-    font-size: .95rem;
+    font-size: 0.95rem;
     text-align: center;
   }
 }

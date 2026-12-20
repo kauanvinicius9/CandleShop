@@ -10,7 +10,6 @@ dialog:not([open]) {
     padding: 0;
     max-width: 420px;
     width: 90%;
-    box-shadow: $shadow-soft;
     background-color: $color-white;
     z-index: 99999 !important;
 

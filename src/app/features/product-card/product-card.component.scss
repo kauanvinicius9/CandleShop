@@ -10,15 +10,10 @@
   flex-direction: column;
   overflow: hidden;
   background: $color-white;
-  border-radius: $radius-md;
-  box-shadow: $shadow-soft;
-  transition: transform .2s ease, box-shadow .2s ease;
+  border-radius: $radius-sm;
+  border: 1px solid $border;
   height: 100%;
   width: 100%;
-
-  &:hover {
-    box-shadow: $shadow-hover;
-  }
 
   &__image {
     display: flex;

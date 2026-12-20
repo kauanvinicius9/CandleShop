@@ -9,11 +9,11 @@
 
     &__icon {
         position: absolute;
-        width: 15px;
         left: 14px;
-        font-size: 0.95rem;
+        width: 18px;
+        height: 18px;
+        color: $color-silver;
         pointer-events: none;
-        
     }
 
     &__input {
@@ -25,11 +25,14 @@
         color: $color-black;
         font-size: 0.94rem;
         outline: none;
-        box-shadow: $shadow-soft;
         transition: border-color 0.3s ease;
 
         &::placeholder {
             color: $color-silver;
+        }
+
+        &:focus {
+            border-color: $color-black;
         }
     }
 

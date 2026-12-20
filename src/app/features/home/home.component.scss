@@ -2,32 +2,46 @@
 
 .hero {
   background: linear-gradient(135deg, $color-clean-200, $color-blue-100);
-  padding: 64px 0;
+  padding: clamp(48px, 7vw, 88px) 24px;
   display: flex;
   align-items: center;
   justify-content: center;
-
 
   &__inner {
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    max-width: 800px;
+    max-width: 720px;
+    width: 100%;
     margin: 0 auto;
-    grid-template-columns: 1.1fr 1fr;
-    gap: 24px;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  &__eyebrow {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $color-blue-500;
+    margin-bottom: 12px;
   }
 
   &__title {
-    margin: 16px 0;
-    font-size: 2.6rem;
-    line-height: 1.2;
+    margin: 0 0 16px;
+    font-size: clamp(2rem, 3.8vw, 3rem);
+    line-height: 1.15;
     color: $color-black;
   }
 
   &__subtitle {
-    max-width: 540px;
+    max-width: 48ch;
     color: $color-silver;
     font-size: 1.05rem;
     line-height: 1.7;
@@ -39,7 +53,15 @@
     flex-wrap: wrap;
     justify-content: center;
     gap: 12px;
-    margin-top: 24px;
+    margin-top: 28px;
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+    background: $color-white;
   }
 
   &__overlay {
@@ -65,17 +87,52 @@
 
   &__grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
   }
 }
 
 .highlight-card {
-  padding: 28px;
+  padding: 28px 24px;
   text-align: center;
   background: $color-white;
-  border-radius: $radius-md;
-  box-shadow: $shadow-soft;
+  border-radius: $radius-sm;
+  border: 1px solid $border;
+  transition: border-color .2s ease;
+
+  &:hover {
+    border-color: $color-blue-500;
+  }
+
+  &__icon {
+    width: 44px;
+    height: 44px;
+    margin: 0 auto 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: $color-clean-200;
+    color: $color-blue-500;
+
+    svg {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  h3 {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+    color: $color-blue-500;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: $color-silver;
+  }
 }
 
 .featured {
@@ -135,12 +192,15 @@
     &__inner {
       grid-template-columns: 1fr;
       gap: 36px;
+    }
+
+    &__text {
+      align-items: center;
       text-align: center;
     }
 
     &__subtitle {
       max-width: 100%;
-      margin: 0 auto;
     }
 
     &__buttons {
@@ -148,14 +208,12 @@
     }
 
     &__image {
-      height: 350px;
+      max-height: 360px;
+      aspect-ratio: 16 / 10;
     }
   }
 
-  .highlights__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
+  .highlights__grid,
   .featured__grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -165,21 +223,14 @@
   .hero {
     padding: 40px 0;
 
-    &__title {
-      font-size: 2rem;
-    }
-
-    &__subtitle {
-      font-size: 1rem;
-    }
-
     &__buttons {
       flex-direction: column;
       align-items: stretch;
+      width: 100%;
     }
 
     &__image {
-      height: 280px;
+      max-height: 280px;
     }
   }
 
@@ -212,8 +263,8 @@
     }
 
     &__image {
-      height: 220px;
-      border-radius: 18px;
+      max-height: 220px;
+      border-radius: 12px;
     }
   }
 

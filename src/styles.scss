@@ -19,12 +19,9 @@ $color-danger: #ef4444;
 $background-color-success: #e7fff0;
 $background-color-danger: #ffe3e3;
 
-$shadow-soft: 0 8px 24px #6b4a3a1f;
-$shadow-hover: 0 12px 32px #6b4a3a2e;
+$border: #f7f5f5;;
 
 $radius-sm: 8px;
-$radius-md: 14px;
-$radius-lg: 24px;
 
 $font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
@@ -73,9 +70,9 @@ button {
   justify-content: center;
   gap: 8px;
   padding: 12px 26px;
-  border-radius: $radius-lg;
+  border-radius: $radius-sm;
   font-size: 0.95rem;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s ease;
+  transition: transform 0.15s ease, background 0.2s ease;
 
   &:hover {
       transform: translateY(-2px);
@@ -85,11 +82,9 @@ button {
 .button-primary {
   background: $color-blue-500;
   color: $color-white;
-  box-shadow: $shadow-soft;
 
   &:hover {
     background: $color-blue-500;
-    box-shadow: $shadow-hover;
   }
 }
 

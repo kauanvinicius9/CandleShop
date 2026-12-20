@@ -5,8 +5,8 @@
     flex-direction: column;
     overflow: hidden;
     background: $color-white;
-    border-radius: $radius-md;
-    box-shadow: $shadow-soft;
+    border-radius: $radius-sm;
+    border: 1px solid $border;
 
     &__image {
         display: flex;
@@ -50,7 +50,12 @@
 
 .skeleton-box {
     border-radius: $radius-sm;
-    background: linear-gradient(90deg, #0000000f 25%, #0000001f 50%, #0000000f 75%);
+    background: linear-gradient(
+        90deg, 
+        #0000000f 25%, 
+        #0000001f 50%, 
+        #0000000f 75%
+    );
     background-size: 200% 100%;
     animation: shimmer 1.5s infinite ease-in-out;
 
