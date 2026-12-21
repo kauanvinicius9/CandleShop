@@ -19,13 +19,15 @@ $color-danger: #ef4444;
 $background-color-success: #e7fff0;
 $background-color-danger: #ffe3e3;
 
-$border: #f7f5f5;;
+$border: #f7f5f5;
 
 $radius-sm: 8px;
 
 $font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -34,17 +36,9 @@ html, body {
   padding: 0;
   font-family: $font-body;
   height: 100%;
-}
-
-body {
-  background: $color-white;
-  color: $color-ink;
   line-height: 1.55;
-}
-
-h1, h2, h3, h4 {
-  color: $color-blue-500-2;
-  margin: 0;
+  color: $color-ink;
+  background: $color-white;
 }
 
 a {
@@ -52,67 +46,11 @@ a {
   text-decoration: none;
 }
 
-button {
-  cursor: pointer;
-  border: none;
-  outline: none;
-}
 
 .container {
   max-width: 1180px;
   margin: 0 auto;
   padding: 0 24px;
-}
-
-.button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 12px 26px;
-  border-radius: $radius-sm;
-  font-size: 0.95rem;
-  transition: transform 0.15s ease, background 0.2s ease;
-
-  &:hover {
-      transform: translateY(-2px);
-  }
-}
-
-.button-primary {
-  background: $color-blue-500;
-  color: $color-white;
-
-  &:hover {
-    background: $color-blue-500;
-  }
-}
-
-.button-outline {
-  background: transparent;
-  border: 1.5px solid $color-blue-500;
-  color: $color-blue-500;
-
-  &:hover {
-    background: $color-clean-200;
-  }
-}
-
-.button-danger {
-  background: transparent;
-  color: $color-danger;
-}
-
-.section-title {
-  font-size: 2.1rem;
-  margin-bottom: 8px;
-}
-
-.section-subtitle {
-  color: $color-blue-500;
-  font-size: 1.02rem;
-  margin-bottom: 32px;
-  max-width: 560px;
 }
 
 .tag {

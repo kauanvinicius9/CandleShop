@@ -13,7 +13,7 @@
         justify-content: center;
         align-items: center;
         aspect-ratio: 1 / 1;
-        padding: 13px;
+        padding: 12px;
         width: 100%;
     }
 
@@ -21,7 +21,8 @@
         display: flex;
         flex: 1;
         flex-direction: column;
-        padding: 18px;
+        padding: 16px;
+        gap: 6px;
     }
 
     &__fragrance {
@@ -62,13 +63,13 @@
     &--image {
         width: 100%;
         height: 100%;
-        border-radius: 9px;
+        border-radius: $radius-sm;
     }
 
     &--tag {
         width: 68px;
         height: 22px;
-        border-radius: 999px;
+        border-radius: $radius-sm;
     }
 
     &--title {
@@ -98,7 +99,7 @@
     &--bulk {
         width: 70%;
         height: 18px;
-        border-radius: 5px;
+        border-radius: $radius-sm;
     }
 
     &--weight {
@@ -110,9 +111,9 @@
 
     &--button {
         width: 100%;
-        height: 39px;
+        height: 38px;
         margin-top: auto;
-        border-radius: 8px;
+        border-radius: $radius-sm;
     }
 }
 
@@ -128,7 +129,7 @@
 @media (max-width: 992px) {
     .product-card {
         &__body {
-            padding: 18px;
+            padding: 17px;
         }
 
         .skeleton-box--title {
@@ -144,7 +145,7 @@
         }
 
         &__body {
-            padding: 15px;
+            padding: 14px;
         }
 
         &__fragrance {
@@ -163,7 +164,7 @@
 
 @media (max-width: 480px) {
     .product-card {
-        border-radius: 13px;
+        border-radius: $radius-sm;
 
         &__image {
             padding: 8px;
@@ -176,5 +177,12 @@
         .skeleton-box--button {
             height: 38px;
         }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skeleton-box {
+        animation: none;
+        background: $color-clean-200;
     }
 }

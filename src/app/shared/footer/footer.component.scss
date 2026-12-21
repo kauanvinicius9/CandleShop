@@ -1,3 +1,5 @@
+@use "../../../styles.scss" as *;
+
 .footer {
   background-color: #f7f4ef;
   color: #2c2825;
@@ -38,6 +40,7 @@
     font-size: 1.2rem;
     font-weight: 600;
     margin-bottom: 1rem;
+    color: $color-blue-500-2;
   }
 
   &__socials {
@@ -52,7 +55,8 @@
       height: 36px;
       border-radius: 50%;
       color: #5c554f;
-      transition: color 0.25s ease, background-color 0.25s ease;
+      transition: color 0.25s ease, 
+                          background-color 0.25s ease;
 
       &:hover {
         color: #6e4730;

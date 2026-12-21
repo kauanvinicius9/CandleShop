@@ -2,7 +2,7 @@
 
 .about-products {
   padding: 4rem 0 6rem;
-  background-color: #ffffff;
+  background-color: $color-white;
   color: $color-black;
 
   &__hero {
@@ -24,12 +24,13 @@
     font-weight: 700;
     line-height: 1.15;
     letter-spacing: -0.02em;
+    color: $color-blue-500-2;
   }
 
   &__lead {
     font-size: 1.1rem;
     line-height: 1.6;
-    color: lighten($color-black, 25%);
+    color: $color-black;
   }
 
   &__intro-banner {
@@ -40,7 +41,7 @@
     p {
       font-size: 1.35rem;
       line-height: 1.5;
-      color: lighten($color-black, 15%);
+      color: $color-black;
       margin-bottom: 3rem;
 
       strong {
@@ -190,10 +191,6 @@
   .info-block {
     grid-template-columns: 1fr;
     gap: 3rem;
-
-    .info-block__content {
-      order: 2;
-    }
   }
 }
 

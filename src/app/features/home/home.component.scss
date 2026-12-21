@@ -47,39 +47,6 @@
     line-height: 1.7;
     margin: 0 auto;
   }
-
-  &__buttons {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-    margin-top: 28px;
-  }
-
-  &__image {
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    display: block;
-    background: $color-white;
-  }
-
-  &__overlay {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: #00000073;
-    opacity: 0;
-    transition: opacity .3s ease;
-    cursor: default;
-
-    span {
-      color: $color-white;
-      font-size: 1.3rem;
-    }
-  }
 }
 
 .highlights {
@@ -121,12 +88,6 @@
     }
   }
 
-  h3 {
-    margin: 0 0 8px;
-    font-size: 1.15rem;
-    color: $color-blue-500;
-  }
-
   p {
     margin: 0;
     font-size: 0.95rem;
@@ -145,38 +106,6 @@
   }
 }
 
-.button_primary,
-.button_outline {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  text-decoration: none;
-  transition: .3s ease;
-}
-
-.button_primary {
-  padding: 13px 25px;
-  background: $color-blue-500;
-  color: $color-white;
-  border-radius: $radius-sm;
-
-  &:hover {
-    opacity: .85;
-  }
-}
-
-.button_outline {
-  padding: 11px 25px;
-  border: 2px solid $color-blue-500;
-  border-radius: $radius-sm;
-  color: $color-blue-500;
-
-  &:hover {
-    background: $color-blue-500;
-    color: $color-white;
-  }
-}
-
 .section-title {
   color: $color-black;
 }
@@ -190,7 +119,6 @@
     padding: 48px 0;
 
     &__inner {
-      grid-template-columns: 1fr;
       gap: 36px;
     }
 
@@ -201,15 +129,6 @@
 
     &__subtitle {
       max-width: 100%;
-    }
-
-    &__buttons {
-      justify-content: center;
-    }
-
-    &__image {
-      max-height: 360px;
-      aspect-ratio: 16 / 10;
     }
   }
 
@@ -222,21 +141,6 @@
 @media (max-width: 768px) {
   .hero {
     padding: 40px 0;
-
-    &__buttons {
-      flex-direction: column;
-      align-items: stretch;
-      width: 100%;
-    }
-
-    &__image {
-      max-height: 280px;
-    }
-  }
-
-  .button_primary,
-  .button_outline {
-    width: 100%;
   }
 
   .highlight-card {
@@ -260,11 +164,6 @@
 
     &__subtitle {
       font-size: .95rem;
-    }
-
-    &__image {
-      max-height: 220px;
-      border-radius: 12px;
     }
   }
 

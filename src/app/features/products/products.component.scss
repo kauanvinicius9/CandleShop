@@ -34,13 +34,18 @@
 
     &:hover {
       border-color: $color-blue-500-2;
-      background: #00000006;
+      background: $color-clean-100;
     }
 
     &.is-active {
       border-color: $color-blue-500-2;
       background: $color-blue-500-2;
       color: $color-white;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-blue-500-2;
+      outline-offset: 2px;
     }
   }
 

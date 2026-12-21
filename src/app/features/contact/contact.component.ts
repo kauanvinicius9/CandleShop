@@ -68,23 +68,6 @@ export class ContactComponent {
     return this.contactForm.controls;
   }
 
-  openModal(): void {
-    if (this.contactForm.invalid) {
-      this.contactForm.markAllAsTouched();
-      return;
-    }
-    this.showConfirmModal.set(true);
-  }
-
-  handleConfirm(): void {
-    this.showConfirmModal.set(false);
-    this.submit();
-  }
-
-  handleCancel(): void {
-    this.showConfirmModal.set(false);
-  }
-
   submit(): void {
     this.submitted.set(false);
     this.errorMessage.set(false);
